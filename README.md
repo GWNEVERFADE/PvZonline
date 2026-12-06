@@ -14,11 +14,12 @@
 
 前往 **[Releases 最新版本页面](https://github.com/GWNEVERFADE/PvZonline/releases/latest)** 下载单文件可执行程序 `PvZonline.exe`：
 
+- **自动版本检测**：启动进入大厅时自动比对 GitHub 最新版本，有新版时自动弹窗提示并附带 GitHub 资源地址（支持一键打开或复制）。
 - **单文件免安装**：内置运行库（VC++ / UCRT x86）与依赖资源，双击 `PvZonline.exe` 即可直接启动进入对战大厅。
-- **当前最新版本**：`v1.0.0`（约 `114.42 MB`）
+- **当前最新版本**：`v1.0.0`（约 `114.43 MB`）
 - **SHA-256 校验值**：
   ```text
-  826D59B72C3DDA465E301247656A15DBDA3DD05407DAA740D1F4B5812E42B881
+  1FA9CC02A8CFF61A847663147B876188F4C53B07E92BA17C75FBF7721745419C
   ```
 
 ---
